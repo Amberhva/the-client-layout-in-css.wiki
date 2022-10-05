@@ -1,7 +1,7 @@
 Neem eens een kijkje door mijn wiki:
 
-* 📄  [Debriefing]()
-* 🔍 [Analyseren]()
+* 📄  [Debriefing](https://github.com/Amberhva/the-client-layout-in-css/wiki/%F0%9F%93%84-Debriefing)
+* 🔍  [Analyseren]()
 * ✏️  [Ontwerpen]()
 * 🔨  [Bouwen]()
 * 📑  [Integreren]()
