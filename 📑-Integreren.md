@@ -1,0 +1,1 @@
+Alle aanpassingen die ik heb gemaakt, heb ik gepushed en staan nu online op mijn GitHub.
