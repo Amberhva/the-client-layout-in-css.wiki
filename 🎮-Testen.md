@@ -1,0 +1,1 @@
+Het testen ging voor mij erg goed. Ik heb veel gespeeld met het invullen van verschillende waardes van de grids om te kijken wat het doet. Hierdoor begreep ik ook waarbij de verschillende waardes hoorden.
